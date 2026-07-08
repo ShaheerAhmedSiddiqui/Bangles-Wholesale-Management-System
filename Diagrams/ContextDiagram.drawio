@@ -1,0 +1,42 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36">
+  <diagram name="Page-1" id="DlQQ64xaw7Wr1EirGeyg">
+    <mxGraphModel dx="1147" dy="575" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QFwS2A5Cn6GAKkw6_gZ5-33" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="QFwS2A5Cn6GAKkw6_gZ5-32" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="280" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QFwS2A5Cn6GAKkw6_gZ5-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;" value="BangleStore Pro (System)" vertex="1">
+          <mxGeometry height="90" width="180" x="300" y="795" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwS2A5Cn6GAKkw6_gZ5-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="Store Owner" vertex="1">
+          <mxGeometry height="40" width="100" x="30" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwS2A5Cn6GAKkw6_gZ5-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="Customer" vertex="1">
+          <mxGeometry height="40" width="100" x="30" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwS2A5Cn6GAKkw6_gZ5-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="Accountant" vertex="1">
+          <mxGeometry height="40" width="100" x="650" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwS2A5Cn6GAKkw6_gZ5-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="Sales Clerk" vertex="1">
+          <mxGeometry height="40" width="100" x="650" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwS2A5Cn6GAKkw6_gZ5-28" edge="1" parent="1" source="QFwS2A5Cn6GAKkw6_gZ5-24" style="endArrow=open;html=1;rounded=0;strokeWidth=2;" target="QFwS2A5Cn6GAKkw6_gZ5-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwS2A5Cn6GAKkw6_gZ5-29" edge="1" parent="1" source="QFwS2A5Cn6GAKkw6_gZ5-25" style="endArrow=open;html=1;rounded=0;strokeWidth=2;" target="QFwS2A5Cn6GAKkw6_gZ5-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwS2A5Cn6GAKkw6_gZ5-30" edge="1" parent="1" source="QFwS2A5Cn6GAKkw6_gZ5-23" style="endArrow=open;html=1;rounded=0;strokeWidth=2;" target="QFwS2A5Cn6GAKkw6_gZ5-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QFwS2A5Cn6GAKkw6_gZ5-31" edge="1" parent="1" source="QFwS2A5Cn6GAKkw6_gZ5-23" style="endArrow=open;html=1;rounded=0;strokeWidth=2;" target="QFwS2A5Cn6GAKkw6_gZ5-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
