@@ -225,7 +225,12 @@ This repository contains the documentation prepared for the Software Requirement
 
 **Shaheer Ahmed Siddiqui**
 BS Software Engineering
+—Sukkur IBA University
 
-Sukkur IBA University
+📧 Email: mrshaheer75@gmail.com
+
+🔗 LinkedIn: https://www.linkedin.com/in/shaheer-ahmed-siddiqui-b381a1248/
+
+💻 GitHub: https://github.com/ShaheerAhmedSiddiqui/
 
 ---
